@@ -1,0 +1,55 @@
+# File Organizer using Python
+
+## Project Overview
+This Python automation project organizes files into folders based on file type.
+
+The program automatically sorts:
+- Images
+- PDFs
+- Videos
+- Python Files
+- Text Files
+- Other Files
+
+---
+
+## Features
+- Automatic File Organization
+- Folder Creation
+- File Type Detection
+- File Moving Automation
+- Command-Line Interface
+
+---
+
+## Technologies Used
+- Python
+- os module
+- shutil module
+
+---
+
+## Concepts Learned
+- File Handling
+- Automation
+- Loops
+- Conditions
+- Working with Directories
+- Python OS Operations
+
+---
+
+## Project Workflow
+1. Read Folder Contents
+2. Detect File Types
+3. Create Folders
+4. Move Files Automatically
+
+---
+
+## Future Improvements
+- GUI Version
+- Duplicate File Detection
+- File Renaming
+- Automatic Scheduling
+- Custom Categories
